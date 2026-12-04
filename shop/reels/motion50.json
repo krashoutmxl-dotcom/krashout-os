@@ -1,0 +1,9586 @@
+{
+ "m01-prima": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu prima te pidió prestada la bolsa. En marzo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu prima te pidió prestada la",
+        "lead"
+       ],
+       [
+        "bolsa.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "en marzo",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Ya es diciembre. ¿y mi bolsa? Ya casi te la regreso.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ya es",
+        "lead"
+       ],
+       [
+        "diciembre.",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿Y mi bolsa?",
+        0.9
+       ],
+       [
+        "her",
+        "ya casi te la regreso",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Ya no prestes. Ten la tuya.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ya no prestes.",
+        "wlead"
+       ],
+       [
+        "Ten la",
+        "white"
+       ],
+       [
+        "tuya.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Elige tu color. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Elige",
+        "lead"
+       ],
+       [
+        "tu color",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m02-mama-otra": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu mamá dice que no necesitas otra bolsa. Ya tienes ocho.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu mamá dice que no necesitas otra",
+        "lead"
+       ],
+       [
+        "bolsa.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "ya tienes ocho",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pero ninguna: le cabe la laptop, combina con todo, pesa casi nada.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pero ninguna:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "le cabe la laptop",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "combina con todo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "pesa casi nada",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Esta sí la necesitas.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Esta sí",
+        "wlead"
+       ],
+       [
+        "la",
+        "white"
+       ],
+       [
+        "necesitas.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Elige la tuya. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Elige",
+        "lead"
+       ],
+       [
+        "la tuya",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m03-novio-navidad": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu novio preguntó qué quieres de Navidad. Dijiste: lo que sea.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu novio preguntó qué quieres de",
+        "lead"
+       ],
+       [
+        "Navidad.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "dijiste: lo que sea",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y él entendió: ¿unos calcetines? Mejor te mando el link.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y él",
+        "lead"
+       ],
+       [
+        "entendió:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿unos calcetines?",
+        0.9
+       ],
+       [
+        "me",
+        "mejor te mando el link",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Ahórrale la duda.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ahórrale",
+        "wlead"
+       ],
+       [
+        "la",
+        "white"
+       ],
+       [
+        "duda.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Mándale esto. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mándale",
+        "lead"
+       ],
+       [
+        "esto",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m04-tres-anos": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Llevas tres años con la misma bolsa. Ya pide auxilio.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Llevas tres años con la misma",
+        "lead"
+       ],
+       [
+        "bolsa.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "ya pide auxilio",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Ya tiene: el cierre roto, una mancha de café, traumas.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ya tiene:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "el cierre roto",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "una mancha de café",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "traumas",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Date un gusto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Date",
+        "wlead"
+       ],
+       [
+        "un",
+        "white"
+       ],
+       [
+        "gusto.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Hay relevo. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Hay",
+        "lead"
+       ],
+       [
+        "relevo",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m05-uni-manos": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Llegaste a la uni con todo en las manos. Otra vez.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Llegaste a la uni con todo en las",
+        "lead"
+       ],
+       [
+        "manos.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "otra vez",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Cargando: la laptop, tres libretas, el cargador, la botella.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Cargando:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la laptop",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "tres libretas",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el cargador",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la botella",
+      {
+       "t": 2.95,
+       "x": 690,
+       "y": 1090,
+       "rot": 6,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Que lo cargue la bolsa.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Que lo",
+        "wlead"
+       ],
+       [
+        "cargue la",
+        "white"
+       ],
+       [
+        "bolsa.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La de la uni. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "de la uni",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m06-suegra": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu suegra te vio con bolsa nueva. Y se le antojó.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu suegra te vio con bolsa",
+        "lead"
+       ],
+       [
+        "nueva.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "y se le antojó",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y te preguntó: ¿dónde la compraste? Es secreto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y te",
+        "lead"
+       ],
+       [
+        "preguntó:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿dónde la compraste?",
+        0.9
+       ],
+       [
+        "me",
+        "es secreto",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Bueno, ya no es secreto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Bueno, ya no es",
+        "wlead"
+       ],
+       [
+        "secreto.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pídela aquí. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pídela",
+        "lead"
+       ],
+       [
+        "aquí",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m07-no-compro": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Dijiste: este mes no compro nada. Día cuatro.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Dijiste: este mes no compro",
+        "lead"
+       ],
+       [
+        "nada.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "día cuatro",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Día cuatro, a las 2am: ¿tienen la camel? Sí, ¿te la aparto?",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Día cuatro,",
+        "lead"
+       ],
+       [
+        "a las 2am:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿tienen la camel?",
+        0.9
+       ],
+       [
+        "her",
+        "sí, ¿te la aparto?",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Te entendemos. Pásale.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te",
+        "wlead"
+       ],
+       [
+        "entendemos.",
+        "white"
+       ],
+       [
+        "Pásale.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La camel. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "camel",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m08-intercambio": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "El intercambio dice: regalo bonito. No calcetines.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "El intercambio dice:",
+        "lead"
+       ],
+       [
+        "regalo bonito.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "no calcetines",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 960,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Lo que nadie quiere: otra taza, una vela, calcetines.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Lo que nadie quiere:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "otra taza",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "una vela",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "calcetines",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Llega con esto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Llega",
+        "wlead"
+       ],
+       [
+        "con",
+        "white"
+       ],
+       [
+        "esto.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Regalo resuelto. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Regalo",
+        "lead"
+       ],
+       [
+        "resuelto",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m09-m-o-l": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "La eterna duda: ¿M o L? Cada semana.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La eterna duda:",
+        "lead"
+       ],
+       [
+        "¿M o L?",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "cada semana",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La L carga: la laptop, la libreta, hasta el suéter.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La L carga:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la laptop",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la libreta",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "hasta el suéter",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "La M para diario, la L para todo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La M para diario,",
+        "wlead"
+       ],
+       [
+        "la L para",
+        "white"
+       ],
+       [
+        "todo.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Escoge tu medida. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Escoge",
+        "lead"
+       ],
+       [
+        "tu medida",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m10-de-todo": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu bolsa ya no cierra porque traes de todo. Hasta un tupper.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu bolsa ya no cierra porque traes",
+        "lead"
+       ],
+       [
+        "de todo.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "hasta un tupper",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Adentro hay: un tupper, tres plumas, tickets de 2022.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Adentro hay:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "un tupper",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "tres plumas",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "tickets de 2022",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Mereces más espacio.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mereces",
+        "wlead"
+       ],
+       [
+        "más",
+        "white"
+       ],
+       [
+        "espacio.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Más espacio. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Más",
+        "lead"
+       ],
+       [
+        "espacio",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m11-color-fav": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Te preguntan cuál es tu color favorito. Difícil.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te preguntan cuál es tu",
+        "lead"
+       ],
+       [
+        "color favorito.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "difícil",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 960,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La verdad: ¿cuál te gusta más? Todos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "verdad:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿cuál te gusta más?",
+        0.9
+       ],
+       [
+        "me",
+        "todos",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Entonces llévate dos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Entonces",
+        "wlead"
+       ],
+       [
+        "llévate",
+        "white"
+       ],
+       [
+        "dos.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Elige tus colores. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Elige",
+        "lead"
+       ],
+       [
+        "tus colores",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m12-vuelo": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu vuelo sale en dos horas. Y no has empacado.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu vuelo sale en",
+        "lead"
+       ],
+       [
+        "dos horas.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "y no has empacado",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La bolsa que: se dobla, cabe en la maleta, aguanta el viaje.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La bolsa que:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "se dobla",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "cabe en la maleta",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "aguanta el viaje",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Viaja más ligero.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Viaja",
+        "wlead"
+       ],
+       [
+        "más",
+        "white"
+       ],
+       [
+        "ligero.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para viajar. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "viajar",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m13-amiga-igual": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu amiga llegó con la bolsa que tú querías. En tu color.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu amiga llegó con la bolsa que",
+        "lead"
+       ],
+       [
+        "tú querías.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "en tu color",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Le preguntaste: ¿dónde la compraste? En krashout.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Le",
+        "lead"
+       ],
+       [
+        "preguntaste:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿dónde la compraste?",
+        0.9
+       ],
+       [
+        "her",
+        "en Krashout",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "No te quedes sin la tuya.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "No te quedes",
+        "wlead"
+       ],
+       [
+        "sin la",
+        "white"
+       ],
+       [
+        "tuya.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Aparta la tuya. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Aparta",
+        "lead"
+       ],
+       [
+        "la tuya",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m14-lunes": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Lunes, ocho de la mañana, y tu bolsa no combina. Con nada.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Lunes, ocho de la mañana, y tu bolsa",
+        "lead"
+       ],
+       [
+        "no combina.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "con nada",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Esta combina con: la oficina, la uni, el domingo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Esta combina con:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la oficina",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la uni",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el domingo",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Una para todo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Una",
+        "wlead"
+       ],
+       [
+        "para",
+        "white"
+       ],
+       [
+        "todo.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Combina con todo. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Combina",
+        "lead"
+       ],
+       [
+        "con todo",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m15-hermana": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu hermana te volvió a agarrar la bolsa. Otra vez.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu hermana te volvió a agarrar la",
+        "lead"
+       ],
+       [
+        "bolsa.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "otra vez",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y cuando preguntas: ¿y mi bolsa? ¿cuál bolsa?",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y cuando",
+        "lead"
+       ],
+       [
+        "preguntas:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿y mi bolsa?",
+        0.9
+       ],
+       [
+        "her",
+        "¿cuál bolsa?",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Mejor compra dos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mejor",
+        "wlead"
+       ],
+       [
+        "compra",
+        "white"
+       ],
+       [
+        "dos.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Una para cada quien. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Una para",
+        "lead"
+       ],
+       [
+        "cada quien",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m16-aniversario": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Cumplen un año y él no sabe qué regalarte. Tranquila.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Cumplen un año y él no sabe qué",
+        "lead"
+       ],
+       [
+        "regalarte.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "tranquila",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Tú le ayudas: ¿qué quieres? Ya te mandé el link.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tú le",
+        "lead"
+       ],
+       [
+        "ayudas:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿qué quieres?",
+        0.9
+       ],
+       [
+        "me",
+        "ya te mandé el link",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Pásale este video.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pásale",
+        "wlead"
+       ],
+       [
+        "este",
+        "white"
+       ],
+       [
+        "video.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Este es el link. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Este",
+        "lead"
+       ],
+       [
+        "es el link",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m17-ultima": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Dijiste que la negra era la última. Mentira.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Dijiste que la negra era",
+        "lead"
+       ],
+       [
+        "la última.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "mentira",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Ahora quieres: la camel, la marino, la chocolate.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ahora quieres:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la camel",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la marino",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la chocolate",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Mejor colecciónalas todas.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mejor",
+        "wlead"
+       ],
+       [
+        "colecciónalas",
+        "white"
+       ],
+       [
+        "todas.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Toda la colección. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Toda la",
+        "lead"
+       ],
+       [
+        "colección",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m18-mama-nada": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Diciembre y tu mamá dice que no quiere nada. Sí quiere.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Diciembre y tu mamá dice que no quiere",
+        "lead"
+       ],
+       [
+        "nada.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "sí quiere",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La plática: No me compres nada. Ya te la compré.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "plática:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "no me compres nada",
+        0.9
+       ],
+       [
+        "me",
+        "ya te la compré",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Mamá siempre quiere algo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mamá siempre",
+        "wlead"
+       ],
+       [
+        "quiere",
+        "white"
+       ],
+       [
+        "algo.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para mamá. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "mamá",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m19-gym-cena": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "La bolsa que va del gym a la cena. Sin cambiarla.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La bolsa que va del gym a la",
+        "lead"
+       ],
+       [
+        "cena.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "sin cambiarla",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Le cabe: los tenis, el termo, las llaves.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Le cabe:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "los tenis",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el termo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "las llaves",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Una bolsa para todo el día.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Una bolsa",
+        "wlead"
+       ],
+       [
+        "para todo el",
+        "white"
+       ],
+       [
+        "día.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Todo el día. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Todo",
+        "lead"
+       ],
+       [
+        "el día",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m20-outfit": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Subiste tu outfit y la bolsa se robó todo. Como debe ser.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Subiste tu outfit y la bolsa se",
+        "lead"
+       ],
+       [
+        "robó todo.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "como debe ser",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Los comentarios: ¿y esa bolsa? Nueva.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Los",
+        "lead"
+       ],
+       [
+        "comentarios:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿y esa bolsa?",
+        0.9
+       ],
+       [
+        "me",
+        "nueva",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Que hablen de ti.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Que",
+        "wlead"
+       ],
+       [
+        "hablen de",
+        "white"
+       ],
+       [
+        "ti.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Se roba las fotos. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Se roba",
+        "lead"
+       ],
+       [
+        "las fotos",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m21-suelto": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Cartera, llaves y cel, todo suelto. En el carro.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Cartera, llaves y cel, todo",
+        "lead"
+       ],
+       [
+        "suelto.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "en el carro",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Por fin juntos: la cartera, las llaves, el cel.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Por fin juntos:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la cartera",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "las llaves",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el cel",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Todo en su lugar.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Todo en",
+        "wlead"
+       ],
+       [
+        "su",
+        "white"
+       ],
+       [
+        "lugar.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Orden con estilo. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Orden",
+        "lead"
+       ],
+       [
+        "con estilo",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra-mano.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m22-mayoreo-b": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "¿Vendes en colectivos y te falta producto? Te surtimos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "¿Vendes en colectivos y te falta",
+        "lead"
+       ],
+       [
+        "producto?",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "te surtimos",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Tenemos: mayoreo, menudeo, envíos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tenemos:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "mayoreo",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "menudeo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "envíos",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Surte tu tienda.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Surte",
+        "wlead"
+       ],
+       [
+        "tu",
+        "white"
+       ],
+       [
+        "tienda.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pide la lista. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pide",
+        "lead"
+       ],
+       [
+        "la lista",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m23-llaves": {
+  "music": "house",
+  "bpm": 118,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Saliste con prisa y olvidaste las llaves. Otra vez.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Saliste con prisa y olvidaste",
+        "lead"
+       ],
+       [
+        "las llaves.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "otra vez",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Con esta bolsa: todo tiene lugar, nada se pierde.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Con esta bolsa:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "todo tiene lugar",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "nada se pierde",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Cero prisas.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Cero",
+        "wlead"
+       ],
+       [
+        "prisas.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Todo a la mano. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Todo",
+        "lead"
+       ],
+       [
+        "a la mano",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-negra.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m24-21-dias": {
+  "music": "house",
+  "bpm": 118,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Faltan veinte días para Navidad y llevas cero regalos. Sin pánico.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Faltan veinte días para Navidad y llevas",
+        "lead"
+       ],
+       [
+        "cero regalos.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "sin pánico",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 960,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Tú preguntas: ¿llega antes de navidad? Sí, pide hoy.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tú",
+        "lead"
+       ],
+       [
+        "preguntas:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿llega antes de Navidad?",
+        0.9
+       ],
+       [
+        "her",
+        "sí, pide hoy",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Pídelo con tiempo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pídelo",
+        "wlead"
+       ],
+       [
+        "con",
+        "white"
+       ],
+       [
+        "tiempo.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Regalos listos. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Regalos",
+        "lead"
+       ],
+       [
+        "listos",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-chocolate.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m25-jubilada": {
+  "music": "house",
+  "bpm": 118,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu bolsa vieja después de cinco años. Jubilada.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu bolsa vieja después de",
+        "lead"
+       ],
+       [
+        "cinco años.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "jubilada",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Ya merece: descanso, reemplazo, respeto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ya merece:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "descanso",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "reemplazo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "respeto",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Dale el relevo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Dale",
+        "wlead"
+       ],
+       [
+        "el",
+        "white"
+       ],
+       [
+        "relevo.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La nueva. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "nueva",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-marino.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m26-compa-media": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu compa dijo que nomás se la medía. Ajá.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu compa dijo que nomás se la",
+        "lead"
+       ],
+       [
+        "medía.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "ajá",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Se la midió en: la boda, el bautizo, la posada.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Se la midió en:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la boda",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el bautizo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la posada",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Que cada quien traiga la suya.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Que cada quien",
+        "wlead"
+       ],
+       [
+        "traiga la",
+        "white"
+       ],
+       [
+        "suya.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Hay para todos. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Hay para",
+        "lead"
+       ],
+       [
+        "todos",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m27-papa-sol": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu papá dice que las gorras son para el sol. No, señor.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu papá dice que las gorras son para el",
+        "lead"
+       ],
+       [
+        "sol.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "no, señor",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "También son para: la fiesta, el antro, la foto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "También son para:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "la fiesta",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el antro",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la foto",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Es puro estilo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Es",
+        "wlead"
+       ],
+       [
+        "puro",
+        "white"
+       ],
+       [
+        "estilo.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Escoge la tuya. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Escoge",
+        "lead"
+       ],
+       [
+        "la tuya",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m28-carne-asada": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Llegaste a la carne asada con la gorra nueva. Y todos voltearon.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Llegaste a la carne asada con la gorra",
+        "lead"
+       ],
+       [
+        "nueva.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "y todos voltearon",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Tu compa preguntó: ¿dónde la compraste? En krashout.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu compa",
+        "lead"
+       ],
+       [
+        "preguntó:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿dónde la compraste?",
+        0.9
+       ],
+       [
+        "me",
+        "en Krashout",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Que todos te pregunten.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Que todos",
+        "wlead"
+       ],
+       [
+        "te",
+        "white"
+       ],
+       [
+        "pregunten.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Las más pedidas. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Las",
+        "lead"
+       ],
+       [
+        "más pedidas",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m29-prepa": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu compa trae la misma gorra desde la prepa. Ya es hora.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu compa trae la misma gorra desde",
+        "lead"
+       ],
+       [
+        "la prepa.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "ya es hora",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Esa gorra ya vio: tres novias, dos trabajos, una boda.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Esa gorra ya vio:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "tres novias",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "dos trabajos",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "una boda",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Regálale otra.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Regálale",
+        "wlead"
+       ],
+       [
+        "otra.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para tu compa. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "tu compa",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m30-morra": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu morra dice que te ves mejor con gorra. Es en serio.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu morra dice que te ves mejor con",
+        "lead"
+       ],
+       [
+        "gorra.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "es en serio",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y te dijo: Ponte la negra. ¿cuál de todas?",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y te",
+        "lead"
+       ],
+       [
+        "dijo:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "ponte la negra",
+        0.9
+       ],
+       [
+        "me",
+        "¿cuál de todas?",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Ten más opciones.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Ten",
+        "wlead"
+       ],
+       [
+        "más",
+        "white"
+       ],
+       [
+        "opciones.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Todas negras. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Todas",
+        "lead"
+       ],
+       [
+        "negras",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m31-corte": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Te cortaron el pelo y quedó mal. Pasa.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te cortaron el pelo y quedó",
+        "lead"
+       ],
+       [
+        "mal.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "pasa",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Solución: una gorra, dos gorras, tres gorras.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Solución:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "una gorra",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "dos gorras",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "tres gorras",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Problema resuelto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Problema",
+        "wlead"
+       ],
+       [
+        "resuelto.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Tapa el corte. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tapa",
+        "lead"
+       ],
+       [
+        "el corte",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m32-cuantas": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Te preguntan cuántas gorras tienes. No las suficientes.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te preguntan cuántas gorras",
+        "lead"
+       ],
+       [
+        "tienes.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "no las suficientes",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "En tu casa: ¿otra gorra? Esta es diferente.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "En tu",
+        "lead"
+       ],
+       [
+        "casa:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿otra gorra?",
+        0.9
+       ],
+       [
+        "me",
+        "esta es diferente",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Siempre hay espacio.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Siempre",
+        "wlead"
+       ],
+       [
+        "hay",
+        "white"
+       ],
+       [
+        "espacio.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La siguiente. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "siguiente",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m33-faltaba": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "El outfit estaba bien, pero le faltaba algo. La gorra.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "El outfit estaba bien, pero le faltaba",
+        "lead"
+       ],
+       [
+        "algo.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "la gorra",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Combina con: hoodie, playera blanca, todo negro.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Combina con:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "hoodie",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "playera blanca",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "todo negro",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Completa el fit.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Completa",
+        "wlead"
+       ],
+       [
+        "el",
+        "white"
+       ],
+       [
+        "fit.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Toda negra. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Toda",
+        "lead"
+       ],
+       [
+        "negra",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m34-sobrino": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu sobrino pidió de Navidad una gorra. Y no cualquiera.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu sobrino pidió de Navidad una",
+        "lead"
+       ],
+       [
+        "gorra.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "y no cualquiera",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Te aclaró: La de los cuernitos. ¿la chucky?",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te",
+        "lead"
+       ],
+       [
+        "aclaró:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "la de los cuernitos",
+        0.9
+       ],
+       [
+        "me",
+        "¿la Chucky?",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Tío favorito.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tío",
+        "wlead"
+       ],
+       [
+        "favorito.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La Chucky. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "Chucky",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m35-concierto": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Fuiste al concierto con la Born Crazy. Foto obligada.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Fuiste al concierto con la",
+        "lead"
+       ],
+       [
+        "Born Crazy.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "foto obligada",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Te pidieron: una foto, el link, que la prestes.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te pidieron:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "una foto",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el link",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "que la prestes",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "No la prestes.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "No la",
+        "wlead"
+       ],
+       [
+        "prestes.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pide la tuya. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pide",
+        "lead"
+       ],
+       [
+        "la tuya",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m36-lunes-chamba": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Lunes en la chamba y cero ganas. Se nota.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Lunes en la chamba y",
+        "lead"
+       ],
+       [
+        "cero ganas.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "se nota",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Una gorra tapa: las ojeras, el pelo, el lunes.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Una gorra tapa:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "las ojeras",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el pelo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el lunes",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Tú tranquilo, jefe.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tú",
+        "wlead"
+       ],
+       [
+        "tranquilo,",
+        "white"
+       ],
+       [
+        "jefe.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para el lunes. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "el lunes",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m37-viernes": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu jefe dijo: viernes casual. Lo tomaste en serio.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu jefe dijo: viernes",
+        "lead"
+       ],
+       [
+        "casual.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "lo tomaste en serio",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "El look: gorra, tenis, actitud.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "El look:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "gorra",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "tenis",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "actitud",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Viernes de gorra.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Viernes",
+        "wlead"
+       ],
+       [
+        "de",
+        "white"
+       ],
+       [
+        "gorra.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para el viernes. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "el viernes",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m38-camo": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu compa dice que el camo ya pasó. Mentira.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu compa dice que el camo ya",
+        "lead"
+       ],
+       [
+        "pasó.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "mentira",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Camo con: negro, blanco, mezclilla.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Camo con:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "negro",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "blanco",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "mezclilla",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "El camo nunca se va.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "El camo",
+        "wlead"
+       ],
+       [
+        "nunca se",
+        "white"
+       ],
+       [
+        "va.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Puro camo. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Puro",
+        "lead"
+       ],
+       [
+        "camo",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m39-ojo-azul": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Hay gorras que ves y ya, y luego está la Ojo Azul. Brilla.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Hay gorras que ves y ya, y luego está la",
+        "lead"
+       ],
+       [
+        "Ojo Azul.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "brilla",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Trae: cristales, bordado 3D, visera azul.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Trae:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "cristales",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "bordado 3D",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "visera azul",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Mírala de cerca.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mírala",
+        "wlead"
+       ],
+       [
+        "de",
+        "white"
+       ],
+       [
+        "cerca.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La Ojo Azul. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "Ojo Azul",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m40-abz": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "No es una gorra, es una firma. Ab.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "No es una gorra, es una",
+        "lead"
+       ],
+       [
+        "firma.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "AB",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Bordado en: el frente, los costados, la visera.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Bordado en:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "el frente",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "los costados",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la visera",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Detalle en todo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Detalle",
+        "wlead"
+       ],
+       [
+        "en",
+        "white"
+       ],
+       [
+        "todo.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La AB. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "AB",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m41-primo": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu primo te dijo: préstamela nomás hoy. Hace un mes.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu primo te dijo: préstamela",
+        "lead"
+       ],
+       [
+        "nomás hoy.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "hace un mes",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y cuando preguntas: ¿y mi gorra? ¿cuál gorra?",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y cuando",
+        "lead"
+       ],
+       [
+        "preguntas:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "me",
+        "¿y mi gorra?",
+        0.9
+       ],
+       [
+        "her",
+        "¿cuál gorra?",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Nunca prestes la gorra.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Nunca prestes",
+        "wlead"
+       ],
+       [
+        "la",
+        "white"
+       ],
+       [
+        "gorra.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Mejor regálale una. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Mejor",
+        "lead"
+       ],
+       [
+        "regálale una",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m42-locion": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Regalo para él que no sea loción. Otra vez no.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Regalo para él que no sea",
+        "lead"
+       ],
+       [
+        "loción.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "otra vez no",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Él quiere: una gorra, pero chida, que nadie tenga.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Él quiere:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "una gorra",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "pero chida",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "que nadie tenga",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Regálale estilo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Regálale",
+        "wlead"
+       ],
+       [
+        "estilo.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para él. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para",
+        "lead"
+       ],
+       [
+        "él",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m43-troca": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "La gorra que combina con tu troca. Negro con negro.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La gorra que combina con tu",
+        "lead"
+       ],
+       [
+        "troca.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "negro con negro",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Toda negra: cruces, gamuza, cero brillo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Toda negra:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "cruces",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "gamuza",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "cero brillo",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Puro negro.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Puro",
+        "wlead"
+       ],
+       [
+        "negro.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La Blackout. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "Blackout",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m44-flames": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Llamas, corazones y actitud. Born crazy.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Llamas, corazones y",
+        "lead"
+       ],
+       [
+        "actitud.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "Born Crazy",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Para: el antro, la carne asada, el concierto.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Para:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "el antro",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "la carne asada",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "el concierto",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Nacido para destacar.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Nacido",
+        "wlead"
+       ],
+       [
+        "para",
+        "white"
+       ],
+       [
+        "destacar.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La Born Crazy. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "Born Crazy",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m45-posada": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Te dijeron que no llevaras gorra a la posada. No escuchaste.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te dijeron que no llevaras gorra a la",
+        "lead"
+       ],
+       [
+        "posada.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "no escuchaste",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Escoge: roja, negra, camo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Escoge:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "roja",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "negra",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "camo",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Posada con estilo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Posada",
+        "wlead"
+       ],
+       [
+        "con",
+        "white"
+       ],
+       [
+        "estilo.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Escoge la tuya. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Escoge",
+        "lead"
+       ],
+       [
+        "la tuya",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-borncrazy.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-blackout.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m46-mayoreo-g": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "¿Tienes tienda y buscas gorras? Mayoreo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "¿Tienes tienda y buscas",
+        "lead"
+       ],
+       [
+        "gorras?",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "mayoreo",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Te surtimos: Barbas, 31 Hats, Báez.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te surtimos:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "Barbas",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "31 Hats",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "Báez",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Surte tu tienda.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Surte",
+        "wlead"
+       ],
+       [
+        "tu",
+        "white"
+       ],
+       [
+        "tienda.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pide la lista. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pide",
+        "lead"
+       ],
+       [
+        "la lista",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ftr.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m47-ex": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "A",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Tu ex vio tu foto con gorra nueva. Y le dio like.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Tu ex vio tu foto con gorra",
+        "lead"
+       ],
+       [
+        "nueva.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "y le dio like",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Te escribió: Te ves bien. Lo sé.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Te",
+        "lead"
+       ],
+       [
+        "escribió:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "te ves bien",
+        0.9
+       ],
+       [
+        "me",
+        "lo sé",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Que se arrepienta solito.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Que se",
+        "wlead"
+       ],
+       [
+        "arrepienta",
+        "white"
+       ],
+       [
+        "solito.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Las de la foto. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Las de",
+        "lead"
+       ],
+       [
+        "la foto",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-chucky.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m48-esa-gorra": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "E",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Siempre te preguntan: ¿y esa gorra? Otra vez.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Siempre te preguntan:",
+        "lead"
+       ],
+       [
+        "¿y esa gorra?",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "otra vez",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 960,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Y tú contestas: ¿dónde la compraste? Pídela por whatsapp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Y tú",
+        "lead"
+       ],
+       [
+        "contestas:",
+        "red"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "chat",
+      [
+       [
+        "her",
+        "¿dónde la compraste?",
+        0.9
+       ],
+       [
+        "me",
+        "pídela por WhatsApp",
+        2.3
+       ]
+      ],
+      {
+       "y": 720
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.3,
+       "y": 1360,
+       "w": 440,
+       "rot": 6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "La pregunta de siempre.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La pregunta",
+        "wlead"
+       ],
+       [
+        "de",
+        "white"
+       ],
+       [
+        "siempre.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Las que preguntan. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Las que",
+        "lead"
+       ],
+       [
+        "preguntan",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.15,
+       "x": 300,
+       "y": 820,
+       "w": 470,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-abz.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 860,
+       "w": 470,
+       "rot": 6
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m49-bcross": {
+  "music": "phonk",
+  "bpm": 128,
+  "key": "D",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Camo, cruz y brillo. B cross.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Camo, cruz y",
+        "lead"
+       ],
+       [
+        "brillo.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 760
+      }
+     ],
+     [
+      "tag",
+      "B Cross",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Trae: cristales, camo, logo 3D.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Trae:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "cristales",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "camo",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "logo 3D",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "red",
+    "d": 2.0,
+    "vo": "Se nota desde lejos.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Se nota",
+        "wlead"
+       ],
+       [
+        "desde",
+        "white"
+       ],
+       [
+        "lejos.",
+        "ink"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "La B Cross. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "La",
+        "lead"
+       ],
+       [
+        "B Cross",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-bcross.png",
+      {
+       "t": 0.15,
+       "x": 540,
+       "y": 900,
+       "w": 720,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "m50-envios": {
+  "music": "house",
+  "bpm": 118,
+  "key": "G",
+  "scenes": [
+   {
+    "bg": "cream",
+    "vo": "Estés donde estés, te llega. A todo méxico.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Estés donde estés,",
+        "lead"
+       ],
+       [
+        "te llega.",
+        "big"
+       ]
+      ],
+      {
+       "y": 300
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.9,
+       "y": 1260,
+       "w": 700
+      }
+     ],
+     [
+      "tag",
+      "a todo México",
+      {
+       "t": 1.9,
+       "x": 740,
+       "y": 860,
+       "rot": -6
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Pide: gorras, bolsas, mayoreo.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pide:",
+        "lead"
+       ]
+      ],
+      {
+       "y": 260
+      }
+     ],
+     [
+      "tag",
+      "gorras",
+      {
+       "t": 0.7,
+       "x": 330,
+       "y": 520,
+       "rot": -6,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "tag",
+      "bolsas",
+      {
+       "t": 1.45,
+       "x": 700,
+       "y": 710,
+       "rot": 5,
+       "bg": [
+        20,
+        18,
+        16
+       ]
+      }
+     ],
+     [
+      "tag",
+      "mayoreo",
+      {
+       "t": 2.2,
+       "x": 400,
+       "y": 900,
+       "rot": -4,
+       "bg": [
+        210,
+        38,
+        26
+       ]
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.2,
+       "y": 1380,
+       "w": 440,
+       "rot": 7
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "ink",
+    "d": 2.0,
+    "vo": "Pide por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Pide por",
+        "wlead"
+       ],
+       [
+        "WhatsApp.",
+        "hl"
+       ]
+      ],
+      {
+       "y": 600
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "cream",
+    "vo": "Gorras y bolsas. Pídela por WhatsApp.",
+    "els": [
+     [
+      "text",
+      [
+       [
+        "Gorras y",
+        "lead"
+       ],
+       [
+        "bolsas",
+        "mid"
+       ]
+      ],
+      {
+       "y": 200,
+       "align": "center"
+      }
+     ],
+     [
+      "sprite",
+      "cut2/bolsa-camel.png",
+      {
+       "t": 0.15,
+       "x": 290,
+       "y": 700,
+       "w": 440,
+       "rot": -6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-ojoazul.png",
+      {
+       "t": 0.35,
+       "x": 790,
+       "y": 720,
+       "w": 440,
+       "rot": 6
+      }
+     ],
+     [
+      "sprite",
+      "cut2/gorra-heartbreaker.png",
+      {
+       "t": 0.55,
+       "x": 540,
+       "y": 1110,
+       "w": 470,
+       "rot": 0
+      }
+     ],
+     [
+      "button",
+      "Pedir por WhatsApp",
+      {
+       "t": 1.2,
+       "y": 1530,
+       "click": 2.6
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}
