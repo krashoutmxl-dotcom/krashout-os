@@ -1,0 +1,2710 @@
+{
+ "color-1": {
+  "bpm": 128,
+  "music": "house",
+  "key": "G",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-mar.jpg",
+    "title": "¿CUÁL ES\nTU COLOR?",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "glitch",
+    "cap": "Chocolate",
+    "move": "up"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "glitch",
+    "cap": "Rosa antiguo",
+    "move": "right"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "shake",
+    "cap": "Ciruela",
+    "move": "up"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "glitch",
+    "cap": "Chocolate L",
+    "move": "down"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "shake",
+    "cap": "Comenta la tuya",
+    "move": "right"
+   }
+  ]
+ },
+ "color-2": {
+  "bpm": 124,
+  "music": "house",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/salvia-botas.jpg",
+    "title": "ELIGE\nUNO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rojo-mar.jpg",
+    "tr": "shake",
+    "cap": "Rojo",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "flash",
+    "cap": "Ciruela",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "shake",
+    "cap": "Café",
+    "move": "down"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "flash",
+    "cap": "Rosa antiguo",
+    "move": "down"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "zoom",
+    "cap": "Comenta la tuya",
+    "move": "zout"
+   }
+  ]
+ },
+ "color-3": {
+  "bpm": 128,
+  "music": "house",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-calle.jpg",
+    "title": "SOLO PUEDES\nQUEDARTE CON UNA",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "zoom",
+    "cap": "Chocolate L",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "glitch",
+    "cap": "Moka",
+    "move": "up"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "zoom",
+    "cap": "Rosa antiguo",
+    "move": "left"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "flash",
+    "cap": "Café",
+    "move": "zout"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/camel-negro.jpg",
+    "mode": "blurfit",
+    "tr": "spin",
+    "cap": "Comenta la tuya",
+    "move": "down"
+   }
+  ]
+ },
+ "color-4": {
+  "bpm": 124,
+  "music": "house",
+  "key": "G",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rojo-mar.jpg",
+    "title": "¿CON CUÁL\nTE QUEDAS?",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "flash",
+    "cap": "Chocolate",
+    "move": "up"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/camel-negro.jpg",
+    "mode": "blurfit",
+    "tr": "glitch",
+    "cap": "Camel",
+    "move": "right"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "shake",
+    "cap": "Azul cielo",
+    "move": "zin"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "flash",
+    "cap": "Moka",
+    "move": "up"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "shake",
+    "cap": "Comenta la tuya",
+    "move": "up"
+   }
+  ]
+ },
+ "pov-gorra-1": {
+  "bpm": 136,
+  "music": "phonk",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "POV:",
+    "cap": "te llegó la gorra que nadie en tu ciudad tiene",
+    "tr0": "zoom",
+    "cy": 0.6
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "Heartbreaker",
+    "grade": "neon",
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "bg": "fotos/desierto.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/oficial/heartbreaker-frente.jpg",
+    "tr": "flash",
+    "move": "zin",
+    "cap": "Pide la tuya"
+   }
+  ]
+ },
+ "pov-gorra-2": {
+  "bpm": 136,
+  "music": "phonk",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-diablo.jpg",
+    "title": "POV:",
+    "cap": "llegas a la carne asada con la gorra nueva",
+    "tr0": "zoom",
+    "cy": 0.6
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "Ojo Azul",
+    "grade": null,
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "bg": "fotos/joshua-azul.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/oficial/ojoazul-frente.jpg",
+    "tr": "flash",
+    "move": "zin",
+    "cap": "Pide la tuya"
+   }
+  ]
+ },
+ "pov-gorra-3": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "POV:",
+    "cap": "tu compa te pregunta dónde la compraste",
+    "tr0": "zoom",
+    "cy": 0.6
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "Chucky",
+    "grade": "neon",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-borncrazy.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/oficial/chucky-frente.jpg",
+    "tr": "flash",
+    "move": "zin",
+    "cap": "Pide la tuya"
+   }
+  ]
+ },
+ "pov-gorra-4": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "G",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "POV:",
+    "cap": "por fin encontraste la que buscabas",
+    "tr0": "zoom",
+    "cy": 0.6
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "FTR Camo",
+    "grade": "neon",
+    "bg": "fotos/joshua-rojo.jpg"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "bg": "fotos/saguaro.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/oficial/ftr-frente.jpg",
+    "tr": "flash",
+    "move": "zin",
+    "cap": "Pide la tuya"
+   }
+  ]
+ },
+ "pov-gorra-5": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "title": "POV:",
+    "cap": "abriste el paquete y era justo la que querías",
+    "tr0": "zoom",
+    "cy": 0.6
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-borncrazy.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "Born Crazy",
+    "grade": "neon",
+    "bg": "fotos/desierto.jpg"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/oficial/borncrazy-frente.jpg",
+    "tr": "flash",
+    "move": "zin",
+    "cap": "Pide la tuya"
+   }
+  ]
+ },
+ "top3-gorras-1": {
+  "bpm": 140,
+  "music": "trap",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-diablo.jpg",
+    "title": "TOP 3 GORRAS\nDE LA SEMANA",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "ty": 0.3
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "glitch",
+    "title": "#3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "FTR Camo"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "glitch",
+    "title": "#2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Chucky Diablo"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "shake",
+    "title": "#1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Heartbreaker"
+   }
+  ]
+ },
+ "top3-gorras-2": {
+  "bpm": 140,
+  "music": "phonk",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "LAS 3 MÁS\nPEDIDAS",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "ty": 0.3
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.84,
+    "color": [
+     30,
+     8,
+     12
+    ],
+    "tr": "zoom",
+    "title": "#3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "AB"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.84,
+    "color": [
+     30,
+     8,
+     12
+    ],
+    "tr": "shake",
+    "title": "#2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Chucky Diablo"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.84,
+    "color": [
+     30,
+     8,
+     12
+    ],
+    "tr": "shake",
+    "title": "#1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Son of God",
+    "bg": "fotos/joshua-rojo.jpg"
+   }
+  ]
+ },
+ "top3-gorras-3": {
+  "bpm": 140,
+  "music": "trap",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "title": "TOP 3 QUE\nSE AGOTAN",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "ty": 0.3
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "shake",
+    "title": "#3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Chucky"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "shake",
+    "title": "#2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Blackout",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.84,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "zoom",
+    "title": "#1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "AB",
+    "bg": "fotos/joshua-rojo.jpg"
+   }
+  ]
+ },
+ "top3-gorras-4": {
+  "bpm": 140,
+  "music": "phonk",
+  "key": "A",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-diablo.jpg",
+    "title": "LAS 3 QUE\nTODOS QUIEREN",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash",
+    "ty": 0.3
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "color": [
+     8,
+     14,
+     30
+    ],
+    "tr": "zoom",
+    "title": "#3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "El Mago",
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.84,
+    "color": [
+     8,
+     14,
+     30
+    ],
+    "tr": "shake",
+    "title": "#2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Son of God"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.84,
+    "color": [
+     8,
+     14,
+     30
+    ],
+    "tr": "glitch",
+    "title": "#1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Ojo Azul"
+   }
+  ]
+ },
+ "tamano-1": {
+  "bpm": 122,
+  "music": "house",
+  "key": "G",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rojo-mar.jpg",
+    "title": "¿QUÉ TAMAÑO\nES PARA TI?",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "whip",
+    "title": "M",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para diario: cartera, cel, llaves y lo que salga"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "whip",
+    "title": "L",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para la uni o viaje: laptop, libreta y hasta el suéter"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-hombro-m.jpg",
+    "tr": "flash",
+    "cap": "Te pasamos medidas por WhatsApp"
+   }
+  ]
+ },
+ "tamano-2": {
+  "bpm": 122,
+  "music": "house",
+  "key": "G",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "title": "¿QUÉ TAMAÑO\nES PARA TI?",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "whip",
+    "title": "M",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para diario: cartera, cel, llaves y lo que salga"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "whip",
+    "title": "L",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para la uni o viaje: laptop, libreta y hasta el suéter"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-fawn-hombro-m.jpg",
+    "tr": "flash",
+    "cap": "Te pasamos medidas por WhatsApp"
+   }
+  ]
+ },
+ "tamano-3": {
+  "bpm": 122,
+  "music": "house",
+  "key": "G",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/ciruela-bosque.jpg",
+    "title": "¿QUÉ TAMAÑO\nES PARA TI?",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "whip",
+    "title": "M",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para diario: cartera, cel, llaves y lo que salga"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "whip",
+    "title": "L",
+    "ty": 0.18,
+    "tsize": 260,
+    "cap": "Para la uni o viaje: laptop, libreta y hasta el suéter"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-mano-m.jpg",
+    "tr": "flash",
+    "cap": "Te pasamos medidas por WhatsApp"
+   }
+  ]
+ },
+ "neon-1": {
+  "bpm": 96,
+  "music": "trap",
+  "key": "E",
+  "grade": null,
+  "glow": [
+   140,
+   20,
+   110
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/joshua-azul.jpg",
+    "title": "DESERT\nEDITION",
+    "tr0": "glitch",
+    "grade": "neon",
+    "ty": 0.3,
+    "tstyle": "punch"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "grade": "neon",
+    "cap": "Ojo Azul",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/desierto.jpg",
+    "mode": "cutout",
+    "bg": "fotos/desierto.jpg",
+    "fg": "cut/bag-cafe-mar.png",
+    "fgw": 0.78,
+    "tr": "whip",
+    "grade": "neon"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "grade": "neon",
+    "cap": "Blackout",
+    "bg": "fotos/saguaro.jpg"
+   }
+  ]
+ },
+ "neon-2": {
+  "bpm": 104,
+  "music": "trap",
+  "key": "E",
+  "grade": null,
+  "glow": [
+   140,
+   20,
+   110
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/joshua-azul.jpg",
+    "title": "NIGHT\nDROP",
+    "tr0": "glitch",
+    "grade": "neon",
+    "ty": 0.3,
+    "tstyle": "punch"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "grade": "neon",
+    "cap": "Blackout",
+    "bg": "fotos/saguaro.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/joshua-rojo.jpg",
+    "mode": "cutout",
+    "bg": "fotos/joshua-rojo.jpg",
+    "fg": "cut/bag-cafe-mar.png",
+    "fgw": 0.78,
+    "tr": "whip",
+    "grade": "neon"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "grade": "neon",
+    "cap": "Chucky",
+    "bg": "/home/claude/krashout-os/shop/paisajes/arboles-rosa.jpg"
+   }
+  ]
+ },
+ "neon-3": {
+  "bpm": 96,
+  "music": "trap",
+  "key": "E",
+  "grade": null,
+  "glow": [
+   140,
+   20,
+   110
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg",
+    "title": "AFTER\nDARK",
+    "tr0": "glitch",
+    "grade": "neon",
+    "ty": 0.3,
+    "tstyle": "punch"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "grade": "neon",
+    "cap": "Ojo Azul",
+    "bg": "fotos/desierto.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/joshua-rojo.jpg",
+    "mode": "cutout",
+    "bg": "fotos/joshua-rojo.jpg",
+    "fg": "cut/bag-rojo-mar.png",
+    "fgw": 0.78,
+    "tr": "whip",
+    "grade": "neon"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "grade": "neon",
+    "cap": "Heartbreaker",
+    "bg": "fotos/saguaro.jpg"
+   }
+  ]
+ },
+ "neon-4": {
+  "bpm": 104,
+  "music": "trap",
+  "key": "C",
+  "grade": null,
+  "glow": [
+   140,
+   20,
+   110
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/desierto.jpg",
+    "title": "VICE\nNIGHTS",
+    "tr0": "glitch",
+    "grade": "neon",
+    "ty": 0.3,
+    "tstyle": "punch"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-bcross.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "grade": "neon",
+    "cap": "B Cross",
+    "bg": "fotos/joshua-rojo.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/saguaro.jpg",
+    "mode": "cutout",
+    "bg": "fotos/saguaro.jpg",
+    "fg": "cut/bag-rojo-mar.png",
+    "fgw": 0.78,
+    "tr": "whip",
+    "grade": "neon"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "grade": "neon",
+    "cap": "FTR Camo",
+    "bg": "fotos/joshua-azul.jpg"
+   }
+  ]
+ },
+ "neon-5": {
+  "bpm": 96,
+  "music": "trap",
+  "key": "C",
+  "grade": null,
+  "glow": [
+   140,
+   20,
+   110
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/joshua-azul.jpg",
+    "title": "NEON\nCOLLECTION",
+    "tr0": "glitch",
+    "grade": "neon",
+    "ty": 0.3,
+    "tstyle": "punch"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.84,
+    "tr": "glitch",
+    "grade": "neon",
+    "cap": "Chucky",
+    "bg": "fotos/saguaro.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/desierto.jpg",
+    "mode": "cutout",
+    "bg": "fotos/desierto.jpg",
+    "fg": "cut/bag-cafe-mar.png",
+    "fgw": 0.78,
+    "tr": "whip",
+    "grade": "neon"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "grade": "neon",
+    "cap": "El Mago",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   }
+  ]
+ },
+ "sabores-1": {
+  "bpm": 130,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "title": "HAY\nSABORES",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-bcross.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still",
+    "cap": "¿Cuál te llevas?"
+   }
+  ]
+ },
+ "sabores-2": {
+  "bpm": 130,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "title": "ESCOGE\nLA TUYA",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-borncrazy.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-bcross.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still",
+    "cap": "¿Cuál te llevas?"
+   }
+  ]
+ },
+ "sabores-3": {
+  "bpm": 130,
+  "music": "phonk",
+  "key": "G",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "PARA TODOS\nLOS GUSTOS",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-borncrazy.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-abz.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "cut",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.9,
+    "color": [
+     240,
+     235,
+     225
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.9,
+    "color": [
+     20,
+     40,
+     90
+    ],
+    "tr": "cut",
+    "move": "still",
+    "cap": "¿Cuál te llevas?"
+   }
+  ]
+ },
+ "looks-1": {
+  "bpm": 126,
+  "music": "house",
+  "key": "E",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-granada-hombro-l.jpg",
+    "title": "3 LOOKS\n1 BOLSA FAVORITA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash",
+    "ty": 0.16,
+    "cap": "Look 1"
+   },
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-mano-m.jpg",
+    "tr": "whip",
+    "cap": "Look 2"
+   },
+   {
+    "beats": 3,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "whip",
+    "cap": "Look 3"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "spin",
+    "cap": "¿Cuál va contigo?"
+   }
+  ]
+ },
+ "looks-2": {
+  "bpm": 126,
+  "music": "house",
+  "key": "A",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 3,
+    "img": "fotos/cafe-blanco.jpg",
+    "title": "3 LOOKS\n1 BOLSA FAVORITA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash",
+    "ty": 0.16,
+    "cap": "Look 1"
+   },
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-rosa-hombro-l.jpg",
+    "tr": "whip",
+    "cap": "Look 2"
+   },
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-hombro-m.jpg",
+    "tr": "whip",
+    "cap": "Look 3"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "spin",
+    "cap": "¿Cuál va contigo?"
+   }
+  ]
+ },
+ "looks-3": {
+  "bpm": 126,
+  "music": "house",
+  "key": "A",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-mano-m.jpg",
+    "title": "3 LOOKS\n1 BOLSA FAVORITA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash",
+    "ty": 0.16,
+    "cap": "Look 1"
+   },
+   {
+    "beats": 3,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "whip",
+    "cap": "Look 2"
+   },
+   {
+    "beats": 3,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "whip",
+    "cap": "Look 3"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "spin",
+    "cap": "¿Cuál va contigo?"
+   }
+  ]
+ },
+ "tips-1": {
+  "bpm": 118,
+  "music": "trap",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rosa-manos.jpg",
+    "title": "NO COMPRES\nUNA BOLSA SIN\nSABER ESTO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom",
+    "ty": 0.28,
+    "tsize": 150
+   },
+   {
+    "beats": 6,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "shake",
+    "title": "1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Mide lo que vas a cargar: laptop, libreta, cosmetiquera",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "slide",
+    "title": "2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Elige un color que combine con todo tu clóset",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "slide",
+    "title": "3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Pregunta por mayoreo si vendes",
+    "cy": 0.62
+   }
+  ]
+ },
+ "tips-2": {
+  "bpm": 118,
+  "music": "trap",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-mar.jpg",
+    "title": "NO COMPRES\nUNA BOLSA SIN\nSABER ESTO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom",
+    "ty": 0.28,
+    "tsize": 150
+   },
+   {
+    "beats": 6,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "glitch",
+    "title": "1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "La M es para diario y la L para la uni",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "shake",
+    "title": "2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Los tonos café y negro van con todo",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "shake",
+    "title": "3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Pide fotos reales antes de comprar",
+    "cy": 0.62
+   }
+  ]
+ },
+ "tips-3": {
+  "bpm": 118,
+  "music": "trap",
+  "key": "C",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rojo-mar.jpg",
+    "title": "NO COMPRES\nUNA BOLSA SIN\nSABER ESTO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom",
+    "ty": 0.28,
+    "tsize": 150
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "glitch",
+    "title": "1",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Revisa que te manden fotos y video",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "spin",
+    "title": "2",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Escoge color pensando en diario, no en una sola salida",
+    "cy": 0.62
+   },
+   {
+    "beats": 6,
+    "img": "fotos/camel-negro.jpg",
+    "mode": "blurfit",
+    "tr": "glitch",
+    "title": "3",
+    "ty": 0.17,
+    "tsize": 220,
+    "cap": "Pregunta por envíos a tu ciudad",
+    "cy": 0.62
+   }
+  ]
+ },
+ "regalo-1": {
+  "bpm": 124,
+  "music": "house",
+  "key": "G",
+  "glow": [
+   150,
+   20,
+   20
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-mar.jpg",
+    "title": "EL REGALO\nQUE SÍ VA A USAR",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "glitch",
+    "cap": "Lo va a usar diario"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "shake",
+    "cap": "Pídelo con tiempo por WhatsApp"
+   }
+  ]
+ },
+ "regalo-2": {
+  "bpm": 124,
+  "music": "house",
+  "key": "G",
+  "glow": [
+   150,
+   20,
+   20
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/ciruela-bosque.jpg",
+    "title": "REGALO\nRESUELTO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/salvia-botas.jpg",
+    "tr": "zoom",
+    "cap": "Cero riesgo de que no le guste"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "glitch",
+    "cap": "Pídelo con tiempo por WhatsApp"
+   }
+  ]
+ },
+ "regalo-3": {
+  "bpm": 124,
+  "music": "house",
+  "key": "G",
+  "glow": [
+   150,
+   20,
+   20
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "title": "NAVIDAD\nSIN ESTRÉS",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/camel-negro.jpg",
+    "mode": "blurfit",
+    "tr": "slide",
+    "cap": "Una bolsa que dura años"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "whip",
+    "cap": "Pídelo con tiempo por WhatsApp"
+   }
+  ]
+ },
+ "regalo-4": {
+  "bpm": 124,
+  "music": "house",
+  "key": "G",
+  "glow": [
+   150,
+   20,
+   20
+  ],
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "title": "PARA ELLA\nPARA ÉL",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 6,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "whip",
+    "cap": "Para ella: una bolsa que use diario"
+   },
+   {
+    "beats": 6,
+    "mode": "cutout",
+    "fg": "cut/cap-blackout.png",
+    "fgw": 0.84,
+    "tr": "zoom",
+    "cap": "Para él: la gorra que no tiene",
+    "bg": "fotos/joshua-azul.jpg"
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "tr": "flash",
+    "cap": "Pídelo antes del 20"
+   }
+  ]
+ },
+ "detalle-1": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/gorra-llamas.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "title": "MIRA EL\nDETALLE",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom",
+    "move": "zin",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/oficial/heartbreaker-frente.jpg",
+    "tr": "zoom",
+    "move": "zin",
+    "cap": "Bordado y acabados de cerca"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "Heartbreaker",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/gorra-llamas.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "tr": "flash",
+    "move": "zout",
+    "cap": "Pide la tuya",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   }
+  ]
+ },
+ "detalle-2": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/gorra-mago.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "title": "MIRA EL\nDETALLE",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom",
+    "move": "zin",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/oficial/elmago-frente.jpg",
+    "tr": "zoom",
+    "move": "zin",
+    "cap": "Bordado y acabados de cerca"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "El Mago",
+    "bg": "fotos/desierto.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/gorra-mago.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "tr": "flash",
+    "move": "zout",
+    "cap": "Pide la tuya",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   }
+  ]
+ },
+ "detalle-3": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/gorra-camo.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "title": "MIRA EL\nDETALLE",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom",
+    "move": "zin",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/oficial/ftr-frente.jpg",
+    "tr": "zoom",
+    "move": "zin",
+    "cap": "Bordado y acabados de cerca"
+   },
+   {
+    "beats": 3,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "cap": "FTR Camo",
+    "bg": "/home/claude/krashout-os/shop/paisajes/montana-rosa.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/gorra-camo.jpg",
+    "mode": "blurfit",
+    "notag": true,
+    "tr": "flash",
+    "move": "zout",
+    "cap": "Pide la tuya",
+    "ty": 0.075,
+    "cy": 0.855,
+    "tsize": 105
+   }
+  ]
+ },
+ "detalle-4": {
+  "bpm": 132,
+  "music": "phonk",
+  "key": "F",
+  "scenes": [
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/oficial/ojoazul-lado.jpg",
+    "title": "MIRA EL\nDETALLE",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/oficial/ojoazul-34.jpg",
+    "tr": "zoom",
+    "move": "zin",
+    "cap": "Cada ángulo cuenta"
+   },
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/oficial/ojoazul-lado2.jpg",
+    "tr": "whip",
+    "move": "left"
+   },
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "tr": "flash",
+    "cap": "Ojo Azul"
+   }
+  ]
+ },
+ "mayoreo-1": {
+  "bpm": 128,
+  "music": "phonk",
+  "key": "D",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rosa-manos.jpg",
+    "title": "¿VENDES\nROPA?",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "whip",
+    "cap": "Surtimos gorras y bolsas"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.84,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "cap": "Mayoreo y menudeo"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "whip",
+    "cap": "Envíos a todo México"
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "tr": "zoom",
+    "cap": "Pide la lista por WhatsApp"
+   }
+  ]
+ },
+ "mayoreo-2": {
+  "bpm": 128,
+  "music": "house",
+  "key": "D",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-calle.jpg",
+    "title": "¿VENDES\nROPA?",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "whip",
+    "cap": "Surtimos gorras y bolsas"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "cap": "Mayoreo y menudeo"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "whip",
+    "cap": "Envíos a todo México"
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "tr": "zoom",
+    "cap": "Pide la lista por WhatsApp"
+   }
+  ]
+ },
+ "mayoreo-3": {
+  "bpm": 128,
+  "music": "house",
+  "key": "D",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rojo-mar.jpg",
+    "title": "¿VENDES\nROPA?",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "whip",
+    "cap": "Surtimos gorras y bolsas"
+   },
+   {
+    "beats": 4,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.84,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "cap": "Mayoreo y menudeo"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "whip",
+    "cap": "Envíos a todo México"
+   },
+   {
+    "beats": 4,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "tr": "zoom",
+    "cap": "Pide la lista por WhatsApp"
+   }
+  ]
+ },
+ "cabe-1": {
+  "bpm": 120,
+  "music": "house",
+  "key": "D",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-mar.jpg",
+    "title": "LO QUE CABE\nEN MI BOLSA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/salvia-botas.jpg",
+    "tr": "whip",
+    "cap": "Laptop"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rojo-mar.jpg",
+    "tr": "zoom",
+    "cap": "Libreta"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "zoom",
+    "cap": "Cosmetiquera"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/blazer.jpg",
+    "mode": "blurfit",
+    "tr": "zoom",
+    "cap": "Y todavía sobra espacio"
+   }
+  ]
+ },
+ "cabe-2": {
+  "bpm": 120,
+  "music": "house",
+  "key": "D",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-calle.jpg",
+    "title": "LO QUE CABE\nEN MI BOLSA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/azul-tienda.jpg",
+    "tr": "slide",
+    "cap": "Laptop"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "zoom",
+    "cap": "Libreta"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rojo-mar.jpg",
+    "tr": "whip",
+    "cap": "Cosmetiquera"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/cafe-blanco.jpg",
+    "tr": "zoom",
+    "cap": "Y todavía sobra espacio"
+   }
+  ]
+ },
+ "cabe-3": {
+  "bpm": 120,
+  "music": "house",
+  "key": "D",
+  "pulse": true,
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-blanco.jpg",
+    "title": "LO QUE CABE\nEN MI BOLSA",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "flash"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/camel-negro.jpg",
+    "mode": "blurfit",
+    "tr": "slide",
+    "cap": "Laptop"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-mar.jpg",
+    "tr": "slide",
+    "cap": "Libreta"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/cafe-calle.jpg",
+    "tr": "slide",
+    "cap": "Cosmetiquera"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "whip",
+    "cap": "Y todavía sobra espacio"
+   }
+  ]
+ },
+ "drop-1": {
+  "bpm": 140,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "title": "NUEVO\nDROP",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "glitch",
+    "ty": 0.3
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-bcross.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ftr.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-mago.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "tr": "glitch"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "tr": "zoom",
+    "cap": "Piezas contadas. Pide la tuya"
+   }
+  ]
+ },
+ "drop-2": {
+  "bpm": 140,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "title": "RESTOCK",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "glitch",
+    "ty": 0.3
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-bcross.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-borncrazy.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "tr": "glitch"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "tr": "zoom",
+    "cap": "Piezas contadas. Pide la tuya"
+   }
+  ]
+ },
+ "drop-3": {
+  "bpm": 140,
+  "music": "phonk",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/paisajes/hats-ojoazul-nubes.jpg",
+    "title": "YA\nLLEGARON",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "glitch",
+    "ty": 0.3
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-chucky34.png",
+    "fgw": 0.9,
+    "color": [
+     210,
+     38,
+     26
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 1,
+    "mode": "cutout",
+    "fg": "cut/cap-sonofgod.png",
+    "fgw": 0.9,
+    "color": [
+     14,
+     13,
+     12
+    ],
+    "tr": "flash",
+    "move": "still"
+   },
+   {
+    "beats": 2,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "tr": "glitch"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "tr": "zoom",
+    "cap": "Piezas contadas. Pide la tuya"
+   }
+  ]
+ },
+ "clases-1": {
+  "bpm": 122,
+  "music": "house",
+  "key": "A",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/rojo-mar.jpg",
+    "title": "REGRESO A\nCLASES EN ENERO",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom",
+    "tsize": 150
+   },
+   {
+    "beats": 6,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "slide",
+    "cap": "La bolsa que aguanta todo el semestre"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/rosa-manos.jpg",
+    "tr": "whip",
+    "cap": "Apártala antes de enero"
+   }
+  ]
+ },
+ "clases-2": {
+  "bpm": 122,
+  "music": "house",
+  "key": "A",
+  "scenes": [
+   {
+    "beats": 4,
+    "img": "fotos/cafe-calle.jpg",
+    "title": "REGRESO A\nCLASES EN ENERO",
+    "box": [
+     12,
+     12,
+     12
+    ],
+    "tr0": "zoom",
+    "tsize": 150
+   },
+   {
+    "beats": 6,
+    "img": "fotos/ciruela-bosque.jpg",
+    "tr": "slide",
+    "cap": "La bolsa que aguanta todo el semestre"
+   },
+   {
+    "beats": 4,
+    "img": "fotos/marino-pared.jpg",
+    "tr": "whip",
+    "cap": "Apártala antes de enero"
+   }
+  ]
+ },
+ "envios-1": {
+  "bpm": 128,
+  "music": "house",
+  "key": "E",
+  "scenes": [
+   {
+    "beats": 3,
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "title": "ENVÍOS A\nTODO MÉXICO",
+    "box": [
+     210,
+     38,
+     26
+    ],
+    "tr0": "zoom"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/rojo-mar.jpg",
+    "tr": "whip"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-ojoazul.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "bg": "fotos/joshua-azul.jpg"
+   },
+   {
+    "beats": 2,
+    "img": "fotos/verde-botas.jpg",
+    "tr": "whip"
+   },
+   {
+    "beats": 2,
+    "mode": "cutout",
+    "fg": "cut/cap-heart.png",
+    "fgw": 0.84,
+    "tr": "whip",
+    "bg": "fotos/saguaro.jpg"
+   },
+   {
+    "beats": 6,
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-ebano-hombro-l.jpg",
+    "tr": "flash",
+    "cap": "Pide por WhatsApp y te lo mandamos"
+   }
+  ]
+ }
+}
