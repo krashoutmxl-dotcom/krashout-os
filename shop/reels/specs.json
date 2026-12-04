@@ -1,0 +1,284 @@
+{
+ "01-bolsa-para-todo": {
+  "scenes": [
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/b3-verde-botas.jpg",
+    "d": 1.8
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/b4-cafe-calle.jpg",
+    "d": 1.6
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/b1-cafe-hombro.jpg",
+    "d": 1.6
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/bolsa-manos.jpg",
+    "d": 1.8
+   }
+  ],
+  "caps": [
+   [
+    0,
+    1.8,
+    "La bolsa que combina con todo"
+   ],
+   [
+    1.8,
+    3.4,
+    "Le Pliage en M y L"
+   ],
+   [
+    3.4,
+    5.0,
+    "Ideas para combinarla todo el día"
+   ],
+   [
+    5.0,
+    6.8,
+    "Pocas piezas por color"
+   ]
+  ]
+ },
+ "02-pov-gorra": {
+  "scenes": [
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-diablo.jpg",
+    "d": 1.5
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "d": 1.2
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "d": 1.2
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "d": 1.2
+   },
+   {
+    "img": "/home/claude/fonts/portada-nubes-cel.jpg",
+    "d": 1.7
+   }
+  ],
+  "caps": [
+   [
+    0,
+    2.7,
+    "POV: encontraste la gorra que nadie más tiene"
+   ],
+   [
+    2.7,
+    5.1,
+    "Diseños que no ves en todos lados"
+   ],
+   [
+    5.1,
+    6.8,
+    "Barbas Hats · 31 Hats · Báez"
+   ]
+  ]
+ },
+ "03-top3-gorras": {
+  "scenes": [
+   {
+    "img": "/home/claude/fonts/portada-nubes-cel.jpg",
+    "d": 1.6
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/ojoazul-34.jpg",
+    "d": 1.3,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/borncrazy-34.jpg",
+    "d": 1.5,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/abz-frente.jpg",
+    "d": 1.5,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-mago.jpg",
+    "d": 1.3
+   }
+  ],
+  "caps": [
+   [
+    0,
+    1.6,
+    "3 gorras que se van primero"
+   ],
+   [
+    1.6,
+    2.9,
+    "1. Ojo Azul"
+   ],
+   [
+    2.9,
+    4.4,
+    "2. Born Crazy"
+   ],
+   [
+    4.4,
+    5.9,
+    "3. AB'z"
+   ],
+   [
+    5.9,
+    7.2,
+    "¿Cuál te llevas?"
+   ]
+  ]
+ },
+ "04-m-o-l": {
+  "scenes": [
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/b4-cafe-calle.jpg",
+    "d": 1.6
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-negro-mano-m.jpg",
+    "d": 1.5,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-marino-hombro-m.jpg",
+    "d": 1.3,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-rosa-hombro-l.jpg",
+    "d": 1.5,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-ebano-hombro-l.jpg",
+    "d": 1.3,
+    "fit": true
+   }
+  ],
+  "caps": [
+   [
+    0,
+    1.6,
+    "¿M o L? Te ayudo a elegir"
+   ],
+   [
+    1.6,
+    4.4,
+    "M: para el día a día"
+   ],
+   [
+    4.4,
+    7.2,
+    "L: para cargar con todo"
+   ]
+  ]
+ },
+ "05-regalo": {
+  "scenes": [
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/bolsa-manos.jpg",
+    "d": 1.8
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-granada-hombro-l.jpg",
+    "d": 1.3,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/heartbreaker-frente.jpg",
+    "d": 1.3,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/bolsas/longchamp-fawn-hombro-m.jpg",
+    "d": 1.3,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "d": 1.5
+   }
+  ],
+  "caps": [
+   [
+    0,
+    1.8,
+    "¿No sabes qué regalar esta Navidad?"
+   ],
+   [
+    1.8,
+    4.4,
+    "Una bolsa o una gorra"
+   ],
+   [
+    4.4,
+    7.2,
+    "Acierto seguro 🎁"
+   ]
+  ]
+ },
+ "06-nuevo-drop": {
+  "scenes": [
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-diablo.jpg",
+    "d": 0.9
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/heartbreaker-frente.jpg",
+    "d": 0.7,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-camo.jpg",
+    "d": 0.7
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/chucky-34.jpg",
+    "d": 0.7,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/intro/intro-llamas.jpg",
+    "d": 0.7
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/oficial/bcross-34.jpg",
+    "d": 0.7,
+    "fit": true
+   },
+   {
+    "img": "/home/claude/fonts/portada-nubes-cel.jpg",
+    "d": 0.7
+   },
+   {
+    "img": "/home/claude/krashout-os/shop/paisajes/b3-verde-botas.jpg",
+    "d": 1.2
+   }
+  ],
+  "caps": [
+   [
+    0,
+    2.3,
+    "Nuevo drop en Krashout"
+   ],
+   [
+    2.3,
+    4.4,
+    "Piezas limitadas"
+   ],
+   [
+    4.4,
+    6.3,
+    "Cuando se acaban, se acaban"
+   ]
+  ]
+ }
+}
